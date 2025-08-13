@@ -195,7 +195,6 @@
     })
   ))
 )
-
 ;; Cancel a pending payment
 (define-public (cancel-payment (payment-id uint))
   (let (
