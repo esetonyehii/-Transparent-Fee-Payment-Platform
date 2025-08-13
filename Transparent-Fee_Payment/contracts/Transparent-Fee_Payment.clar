@@ -85,7 +85,6 @@
       u0)
   })
 )
-
 ;; Get user balance
 (define-read-only (get-balance (user principal))
   (default-to u0 (map-get? user-balances user))
