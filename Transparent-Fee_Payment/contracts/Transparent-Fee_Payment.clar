@@ -213,7 +213,6 @@
     (ok { payment-id: payment-id, status: "cancelled" })
   ))
 )
-
 ;; Withdraw funds from balance
 (define-public (withdraw (amount uint))
   (let (
