@@ -115,7 +115,6 @@
     (ok amount)
   )
 )
-
 ;; Create a new payment with transparent fee calculation
 (define-public (create-payment (recipient principal) (amount uint) (description (string-ascii 256)))
   (let (
@@ -158,7 +157,6 @@
     })
   ))
 )
-
 ;; Process a pending payment
 (define-public (process-payment (payment-id uint))
   (let (
