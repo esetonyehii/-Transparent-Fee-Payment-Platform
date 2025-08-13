@@ -46,7 +46,6 @@
 (define-map user-balances principal uint)
 
 ;; Read-only functions for fee calculation
-
 ;; Calculate base fee (percentage of amount)
 (define-read-only (calculate-base-fee (amount uint))
   (/ (* amount (var-get base-fee-rate)) u10000)
