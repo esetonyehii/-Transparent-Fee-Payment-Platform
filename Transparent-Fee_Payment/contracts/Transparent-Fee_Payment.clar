@@ -233,7 +233,6 @@
 )
 
 ;; Admin functions (only contract owner)
-
 ;; Update fee rates
 (define-public (update-base-fee-rate (new-rate uint))
   (begin
