@@ -50,7 +50,6 @@
 (define-read-only (calculate-base-fee (amount uint))
   (/ (* amount (var-get base-fee-rate)) u10000)
 )
-
 ;; Calculate total fees for a payment
 (define-read-only (calculate-total-fees (amount uint))
   (let (
